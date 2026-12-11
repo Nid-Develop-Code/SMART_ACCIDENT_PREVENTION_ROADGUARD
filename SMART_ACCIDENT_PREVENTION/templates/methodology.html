@@ -1,0 +1,340 @@
+
+{% extends "base.html" %}
+
+{% block title %}Research Methodology | ROADGUARD{% endblock %}
+
+{% block content %}
+
+<section class="rg-method-hero">
+    <div class="rg-container">
+        <span class="rg-eyebrow">RESEARCH DIVISION / 03</span>
+        <p class="rg-kicker">FROM RESEARCH TO EXPERIMENT</p>
+
+        <h1>
+            How We Conduct
+            <span>Our Research.</span>
+        </h1>
+
+        <p>
+            A systematic approach to studying obstacle detection,
+            warning responses and the performance of an educational
+            road-safety prototype.
+        </p>
+
+        <div class="rg-method-meta">
+            <span>APPROACH: EXPERIMENTAL</span>
+            <span>SETTING: CONTROLLED</span>
+            <span>FOCUS: ROAD SAFETY</span>
+        </div>
+    </div>
+</section>
+
+<section class="rg-container rg-method-intro">
+    <div>
+        <p class="rg-kicker">01 / RESEARCH DESIGN</p>
+        <h2>A step-by-step investigation.</h2>
+    </div>
+
+    <div>
+        <p>
+            ROADGUARD follows an experimental and observation-based
+            approach. The prototype is studied in a controlled
+            environment to understand how its sensors respond to
+            nearby objects and how warning signals behave.
+        </p>
+        <p>
+            The research focuses on measuring what the prototype
+            actually does. It does not assume that detecting an
+            obstacle automatically prevents an accident.
+        </p>
+    </div>
+</section>
+
+<section class="rg-container rg-method-process">
+    <p class="rg-kicker">02 / RESEARCH WORKFLOW</p>
+    <h2>Our investigation process.</h2>
+
+    <div class="rg-process-grid">
+        <article class="rg-process-card">
+            <span>01</span>
+            <div class="rg-process-icon">⌕</div>
+            <h3>Observe</h3>
+            <p>Study road-safety challenges and obstacle-related risks.</p>
+        </article>
+
+        <article class="rg-process-card">
+            <span>02</span>
+            <div class="rg-process-icon">⌘</div>
+            <h3>Design</h3>
+            <p>Plan a sensor-based prototype and identify its functions.</p>
+        </article>
+
+        <article class="rg-process-card">
+            <span>03</span>
+            <div class="rg-process-icon">⌁</div>
+            <h3>Experiment</h3>
+            <p>Conduct controlled tabletop tests with stationary objects.</p>
+        </article>
+
+        <article class="rg-process-card">
+            <span>04</span>
+            <div class="rg-process-icon">▤</div>
+            <h3>Analyse</h3>
+            <p>Record observations, compare results and identify limitations.</p>
+        </article>
+    </div>
+</section>
+
+<section class="rg-method-components">
+    <div class="rg-container">
+        <p class="rg-kicker">03 / EXPERIMENTAL SETUP</p>
+        <h2>Prototype components and their roles.</h2>
+        <p class="rg-method-subtitle">
+            The following components are part of the ROADGUARD design.
+            Their functions must be verified through individual tests.
+        </p>
+
+        <div class="rg-component-grid">
+            <article class="rg-component-card">
+                <span class="rg-component-code">SENSOR / 01</span>
+                <h3>HC-SR04 Ultrasonic Sensor</h3>
+                <p>
+                    Measures the distance to a nearby object using
+                    ultrasonic sound waves.
+                </p>
+                <span class="rg-component-role">OBSTACLE DISTANCE</span>
+            </article>
+
+            <article class="rg-component-card">
+                <span class="rg-component-code">MOTION / 02</span>
+                <h3>ADXL345 Accelerometer</h3>
+                <p>
+                    Measures acceleration and movement patterns.
+                    Unusual readings may require further investigation.
+                </p>
+                <span class="rg-component-role">MOTION OBSERVATION</span>
+            </article>
+
+            <article class="rg-component-card">
+                <span class="rg-component-code">CONTROL / 03</span>
+                <h3>Arduino UNO</h3>
+                <p>
+                    Acts as the main controller and processes
+                    readings from connected sensors.
+                </p>
+                <span class="rg-component-role">DATA PROCESSING</span>
+            </article>
+
+            <article class="rg-component-card">
+                <span class="rg-component-code">LOCATION / 04</span>
+                <h3>NEO-6M GPS</h3>
+                <p>
+                    Designed to receive geographical location
+                    information when properly connected and tested.
+                </p>
+                <span class="rg-component-role">LOCATION DATA</span>
+            </article>
+
+            <article class="rg-component-card">
+                <span class="rg-component-code">COMMUNICATION / 05</span>
+                <h3>SIM800L GSM</h3>
+                <p>
+                    Designed to support communication through a
+                    cellular network, subject to network and hardware tests.
+                </p>
+                <span class="rg-component-role">ALERT COMMUNICATION</span>
+            </article>
+
+            <article class="rg-component-card">
+                <span class="rg-component-code">OUTPUT / 06</span>
+                <h3>Buzzer and LEDs</h3>
+                <p>
+                    Provide visible or audible indications when the
+                    programmed warning conditions are met.
+                </p>
+                <span class="rg-component-role">WARNING INDICATION</span>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="rg-container rg-method-experiment">
+    <p class="rg-kicker">04 / EXPERIMENTAL PROCEDURE</p>
+    <h2>How will the prototype be tested?</h2>
+
+    <div class="rg-experiment-list">
+        <article>
+            <span>STEP 01</span>
+            <div>
+                <h3>Prepare the test area</h3>
+                <p>
+                    Place the prototype on a stable surface in a
+                    controlled indoor environment.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>STEP 02</span>
+            <div>
+                <h3>Choose test objects</h3>
+                <p>
+                    Use safe, stationary tabletop objects with
+                    different shapes and surface materials.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>STEP 03</span>
+            <div>
+                <h3>Observe sensor readings</h3>
+                <p>
+                    Record the measured distance and note whether
+                    the prototype identifies the object.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>STEP 04</span>
+            <div>
+                <h3>Observe warning response</h3>
+                <p>
+                    Note whether the buzzer or indicator LEDs respond
+                    according to the programmed conditions.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>STEP 05</span>
+            <div>
+                <h3>Repeat and compare</h3>
+                <p>
+                    Repeat the same test conditions and compare
+                    the recorded observations.
+                </p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="rg-method-variables">
+    <div class="rg-container">
+        <p class="rg-kicker">05 / SCIENTIFIC VARIABLES</p>
+        <h2>What will we measure?</h2>
+
+        <div class="rg-variable-grid">
+            <article>
+                <span>INDEPENDENT VARIABLE</span>
+                <h3>Test conditions</h3>
+                <p>
+                    Object type, object position and distance
+                    during controlled tests.
+                </p>
+            </article>
+
+            <article>
+                <span>DEPENDENT VARIABLE</span>
+                <h3>System response</h3>
+                <p>
+                    Measured distance, detection consistency
+                    and warning response.
+                </p>
+            </article>
+
+            <article>
+                <span>CONTROLLED VARIABLES</span>
+                <h3>Fixed conditions</h3>
+                <p>
+                    Sensor position, test area, object placement
+                    method and test procedure.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="rg-container rg-method-record">
+    <p class="rg-kicker">06 / DATA COLLECTION</p>
+    <h2>How will observations be recorded?</h2>
+    <p class="rg-method-subtitle">
+        Use a table to record real readings during each experiment.
+        The entries below are headings, not experimental results.
+    </p>
+
+    <div class="rg-record-table-wrap">
+        <table class="rg-record-table">
+            <thead>
+                <tr>
+                    <th>Test</th>
+                    <th>Object</th>
+                    <th>Distance</th>
+                    <th>Detected?</th>
+                    <th>Warning?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>Object A</td>
+                    <td>To be recorded</td>
+                    <td>Pending</td>
+                    <td>Pending</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>Object B</td>
+                    <td>To be recorded</td>
+                    <td>Pending</td>
+                    <td>Pending</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>Object C</td>
+                    <td>To be recorded</td>
+                    <td>Pending</td>
+                    <td>Pending</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="rg-record-note">
+        Replace these example rows with actual observations after testing.
+    </p>
+</section>
+
+<section class="rg-method-safety">
+    <div class="rg-container rg-safety-layout">
+        <div>
+            <p class="rg-kicker">07 / SAFETY AND LIMITATIONS</p>
+            <h2>Responsible experimental research.</h2>
+        </div>
+
+        <div class="rg-safety-points">
+            <p>✓ All obstacle tests are conducted in a controlled tabletop setting.</p>
+            <p>✓ No testing is performed on public roads or moving vehicles.</p>
+            <p>✓ Sensor readings are treated as measurements, not guaranteed predictions.</p>
+            <p>✓ GPS, GSM and motion-detection functions are reported only after verification.</p>
+            <p>✓ The prototype is an educational model, not certified automotive safety equipment.</p>
+        </div>
+    </div>
+</section>
+
+<section class="rg-container rg-method-next">
+    <p class="rg-kicker">FROM METHODOLOGY TO IMPLEMENTATION</p>
+    <h2>Explore the ROADGUARD prototype.</h2>
+    <p>
+        Discover the hardware design and the functions being
+        investigated through the prototype.
+    </p>
+    <a href="/prototype" class="rg-button">
+        Explore Hardware Prototype ↗
+    </a>
+</section>
+
+{% endblock %}
+
+

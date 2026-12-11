@@ -1,0 +1,290 @@
+
+{% extends "base.html" %}
+
+{% block title %}Hardware Prototype | ROADGUARD{% endblock %}
+
+{% block content %}
+
+<section class="rg-proto-hero">
+    <div class="rg-proto-container">
+        <span class="rg-proto-label">RESEARCH DIVISION / 04</span>
+        <p class="rg-proto-kicker">HARDWARE • ELECTRONICS • SYSTEM DESIGN</p>
+
+        <h1>
+            Engineering a
+            <span>Safer Road Future.</span>
+        </h1>
+
+        <p>
+            Exploring how sensors, microcontrollers and warning
+            indicators can work together in an educational
+            road-safety prototype.
+        </p>
+
+        <div class="rg-proto-meta">
+            <span>CONTROLLER: ARDUINO UNO</span>
+            <span>DESIGN: SENSOR-BASED</span>
+            <span>STATUS: PROTOTYPE</span>
+        </div>
+    </div>
+</section>
+
+<section class="rg-proto-container rg-proto-intro">
+    <div>
+        <p class="rg-proto-kicker">01 / PROJECT OVERVIEW</p>
+        <h2>Inside the ROADGUARD system.</h2>
+    </div>
+
+    <div>
+        <p>
+            ROADGUARD is an educational prototype designed to
+            investigate obstacle awareness, motion observation
+            and emergency communication concepts.
+        </p>
+        <p>
+            An Arduino UNO acts as the main controller. Different
+            electronic modules are included in the design to
+            explore sensing, processing and warning functions.
+        </p>
+        <p>
+            Each function must be tested separately before it is
+            described as operational.
+        </p>
+    </div>
+</section>
+
+<section class="rg-proto-components">
+    <div class="rg-proto-container">
+        <p class="rg-proto-kicker">02 / HARDWARE INVENTORY</p>
+        <h2>The components behind the prototype.</h2>
+        <p class="rg-proto-subtitle">
+            Each component has a specific role in the system.
+        </p>
+
+        <div class="rg-proto-grid">
+
+            <article class="rg-proto-card">
+                <div class="rg-proto-icon">◉</div>
+                <span>01 / MAIN CONTROLLER</span>
+                <h3>Arduino UNO R3</h3>
+                <p>
+                    The central microcontroller that reads sensor
+                    inputs and manages programmed outputs.
+                </p>
+                <small>PROCESSING UNIT</small>
+            </article>
+
+            <article class="rg-proto-card">
+                <div class="rg-proto-icon">⌁</div>
+                <span>02 / DISTANCE SENSOR</span>
+                <h3>HC-SR04</h3>
+                <p>
+                    Uses ultrasonic waves to estimate the distance
+                    between the sensor and a nearby object.
+                </p>
+                <small>OBSTACLE AWARENESS</small>
+            </article>
+
+            <article class="rg-proto-card">
+                <div class="rg-proto-icon">⌖</div>
+                <span>03 / MOTION SENSOR</span>
+                <h3>ADXL345</h3>
+                <p>
+                    Measures acceleration along three axes and
+                    helps study movement patterns.
+                </p>
+                <small>MOTION OBSERVATION</small>
+            </article>
+
+            <article class="rg-proto-card">
+                <div class="rg-proto-icon">⌾</div>
+                <span>04 / LOCATION MODULE</span>
+                <h3>NEO-6M GPS</h3>
+                <p>
+                    Receives satellite signals to determine
+                    geographical position when properly configured.
+                </p>
+                <small>LOCATION INFORMATION</small>
+            </article>
+
+            <article class="rg-proto-card">
+                <div class="rg-proto-icon">⌁</div>
+                <span>05 / COMMUNICATION MODULE</span>
+                <h3>SIM800L GSM</h3>
+                <p>
+                    Supports cellular communication for an
+                    emergency-alert demonstration.
+                </p>
+                <small>COMMUNICATION</small>
+            </article>
+
+            <article class="rg-proto-card">
+                <div class="rg-proto-icon">◉</div>
+                <span>06 / OUTPUT DEVICES</span>
+                <h3>Buzzer and LEDs</h3>
+                <p>
+                    Provide audible and visual indications
+                    according to programmed conditions.
+                </p>
+                <small>WARNING SYSTEM</small>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="rg-proto-architecture">
+    <div class="rg-proto-container">
+        <p class="rg-proto-kicker">03 / SYSTEM ARCHITECTURE</p>
+        <h2>How the system is organised.</h2>
+        <p class="rg-proto-subtitle">
+            A conceptual representation of the prototype's
+            input, processing and output stages.
+        </p>
+
+        <div class="rg-architecture">
+            <div class="rg-architecture-block">
+                <span>INPUT LAYER</span>
+                <strong>HC-SR04</strong>
+                <strong>ADXL345</strong>
+                <strong>GPS MODULE</strong>
+            </div>
+
+            <div class="rg-architecture-arrow">↓</div>
+
+            <div class="rg-architecture-block rg-architecture-main">
+                <span>PROCESSING LAYER</span>
+                <strong>ARDUINO UNO</strong>
+                <p>Reads inputs and processes programmed conditions.</p>
+            </div>
+
+            <div class="rg-architecture-arrow">↓</div>
+
+            <div class="rg-architecture-block">
+                <span>OUTPUT LAYER</span>
+                <strong>BUZZER + LEDs</strong>
+                <strong>GSM MODULE</strong>
+                <strong>ALERT INDICATION</strong>
+            </div>
+        </div>
+
+        <p class="rg-architecture-note">
+            Conceptual architecture only. Actual connections and
+            working functions depend on the final tested circuit.
+        </p>
+    </div>
+</section>
+
+<section class="rg-proto-container rg-proto-working">
+    <p class="rg-proto-kicker">04 / WORKING PRINCIPLE</p>
+    <h2>Three research functions.</h2>
+
+    <div class="rg-working-grid">
+        <article>
+            <span>FUNCTION 01</span>
+            <h3>Obstacle Awareness</h3>
+            <p>
+                The ultrasonic sensor measures the distance to a
+                nearby object. The controller can compare the
+                reading with a programmed demonstration threshold.
+            </p>
+        </article>
+
+        <article>
+            <span>FUNCTION 02</span>
+            <h3>Motion Observation</h3>
+            <p>
+                The accelerometer records movement and acceleration.
+                Unusual patterns may be studied as possible indicators
+                requiring further verification.
+            </p>
+        </article>
+
+        <article>
+            <span>FUNCTION 03</span>
+            <h3>Emergency Communication</h3>
+            <p>
+                The GPS and GSM modules are intended to explore
+                location reporting and communication when their
+                connections and network functions are verified.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="rg-proto-testing">
+    <div class="rg-proto-container">
+        <p class="rg-proto-kicker">05 / PROTOTYPE VALIDATION</p>
+        <h2>Testing the hardware step by step.</h2>
+
+        <div class="rg-testing-list">
+            <div>
+                <span>01</span>
+                <p>Check the controller and power connections.</p>
+            </div>
+            <div>
+                <span>02</span>
+                <p>Observe ultrasonic sensor readings with stationary objects.</p>
+            </div>
+            <div>
+                <span>03</span>
+                <p>Check buzzer and LED responses under controlled conditions.</p>
+            </div>
+            <div>
+                <span>04</span>
+                <p>Observe accelerometer readings during safe, gentle movement.</p>
+            </div>
+            <div>
+                <span>05</span>
+                <p>Verify GPS and GSM functions independently, if available.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="rg-proto-container rg-proto-limitations">
+    <p class="rg-proto-kicker">06 / ENGINEERING LIMITATIONS</p>
+    <h2>Understanding what the prototype cannot guarantee.</h2>
+
+    <div class="rg-limitation-grid">
+        <article>
+            <h3>Sensor limitations</h3>
+            <p>
+                Detection can vary with object shape, surface,
+                position and environmental conditions.
+            </p>
+        </article>
+
+        <article>
+            <h3>Motion interpretation</h3>
+            <p>
+                Acceleration readings alone cannot confirm that
+                an accident has occurred.
+            </p>
+        </article>
+
+        <article>
+            <h3>Communication dependency</h3>
+            <p>
+                GPS reception and GSM alerts depend on module
+                configuration, power and signal availability.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="rg-proto-container rg-proto-next">
+    <p class="rg-proto-kicker">NEXT / EXPERIMENTAL ANALYSIS</p>
+    <h2>What did our experiments reveal?</h2>
+    <p>
+        Explore the recorded observations, findings and
+        conclusions of the ROADGUARD investigation.
+    </p>
+    <a href="/findings" class="rg-proto-button">
+        Explore Research Findings ↗
+    </a>
+</section>
+
+{% endblock %}
+
+

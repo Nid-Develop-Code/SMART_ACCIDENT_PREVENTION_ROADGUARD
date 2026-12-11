@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Smart Accident Prevention, Detection and Emergency Alert System | ROADGUARD{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">
+        <span class="logo-icon">R</span>
+        <span>ROADGUARD</span>
+    </a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/research">Research</a>
+        <a href="/india-data">Indian Data</a>
+        <a href="/methodology">Methodology</a>
+        <a href="/prototype">Prototype</a>
+        <a href="/findings">Findings</a>
+    </nav>
+</header>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="footer">
+    <h3>ROADGUARD</h3>
+    <p>Smart Accident Prevention, Detection and Emergency Alert System</p>
+    <p>Scientific Research Project | India</p>
+    <p>© 2026 ROADGUARD Research Project</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
+
